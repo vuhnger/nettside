@@ -1,8 +1,8 @@
 import type { GridPosition } from "@/lib/astar";
 
-import type { AStarColors } from "./colors";
+import type { AstarColors } from "./colors";
 import type { Scene } from "./scene";
-import type { AStarSettings } from "./settings";
+import type { AstarSettings } from "./settings";
 
 const fillRoundedCell = (
   context: CanvasRenderingContext2D,
@@ -44,8 +44,8 @@ export type DrawSceneParams = {
   scene: Scene;
   width: number;
   height: number;
-  settings: AStarSettings;
-  colors: AStarColors;
+  settings: AstarSettings;
+  colors: AstarColors;
   reducedMotion: boolean;
   elapsed: number;
 };

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { findAStarPath, getGridPositionKey, type GridPosition } from "./astar";
+import { findAstarPath, getGridPositionKey, type GridPosition } from "./astar";
 
 const expectValidPath = (
   path: GridPosition[],
@@ -21,9 +21,9 @@ const expectValidPath = (
   }
 };
 
-describe("findAStarPath", () => {
+describe("findAstarPath", () => {
   it("finds a shortest path across an empty grid", () => {
-    const result = findAStarPath({
+    const result = findAstarPath({
       columns: 6,
       rows: 5,
       start: { x: 0, y: 0 },
@@ -37,7 +37,7 @@ describe("findAStarPath", () => {
 
   it("routes around blocked cells", () => {
     const blocked = new Set(["1,0", "1,1", "1,2"]);
-    const result = findAStarPath({
+    const result = findAstarPath({
       columns: 4,
       rows: 4,
       start: { x: 0, y: 0 },
@@ -50,7 +50,7 @@ describe("findAStarPath", () => {
   });
 
   it("returns the explored cells when the goal is unreachable", () => {
-    const result = findAStarPath({
+    const result = findAstarPath({
       columns: 3,
       rows: 3,
       start: { x: 0, y: 0 },
@@ -65,7 +65,7 @@ describe("findAStarPath", () => {
 
   it("handles equal start and goal positions", () => {
     expect(
-      findAStarPath({
+      findAstarPath({
         columns: 2,
         rows: 2,
         start: { x: 1, y: 1 },
@@ -81,8 +81,8 @@ describe("findAStarPath", () => {
       start: { x: 0, y: 0 },
       goal: { x: 7, y: 7 },
     };
-    const first = findAStarPath(options);
-    const second = findAStarPath(options);
+    const first = findAstarPath(options);
+    const second = findAstarPath(options);
 
     expect(first).toEqual(second);
     first.path.forEach((position, index) => {
@@ -93,7 +93,7 @@ describe("findAStarPath", () => {
 
   it("rejects invalid or blocked endpoints", () => {
     expect(
-      findAStarPath({
+      findAstarPath({
         columns: 3,
         rows: 3,
         start: { x: -1, y: 0 },
@@ -101,7 +101,7 @@ describe("findAStarPath", () => {
       }),
     ).toEqual({ path: [], visited: [] });
     expect(
-      findAStarPath({
+      findAstarPath({
         columns: 3,
         rows: 3,
         start: { x: 0, y: 0 },

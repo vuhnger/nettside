@@ -1,6 +1,6 @@
 import { createCssVarReader } from "@/components/visualization/canvas";
 
-export type AStarColors = {
+export type AstarColors = {
   grid: string;
   explored: string;
   wall: string;
@@ -13,7 +13,7 @@ export type AStarColors = {
  * Leser fargene fra CSS-variablene på containeren (med fallback til
  * designsystem-tokens på :root), slik at temaet styrer canvas-tegningen.
  */
-export const readColors = (container: HTMLDivElement): AStarColors => {
+export const readColors = (container: HTMLDivElement): AstarColors => {
   const read = createCssVarReader(container);
 
   return {

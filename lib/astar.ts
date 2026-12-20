@@ -12,7 +12,7 @@ type PathNode = {
   parent: PathNode | null;
 };
 
-export type AStarOptions = {
+export type AstarOptions = {
   columns: number;
   rows: number;
   start: GridPosition;
@@ -20,7 +20,7 @@ export type AStarOptions = {
   blocked?: ReadonlySet<string>;
 };
 
-export type AStarResult = {
+export type AstarResult = {
   path: GridPosition[];
   visited: GridPosition[];
 };
@@ -52,13 +52,13 @@ const reconstructPath = (node: PathNode) => {
   return path;
 };
 
-export const findAStarPath = ({
+export const findAstarPath = ({
   columns,
   rows,
   start,
   goal,
   blocked = new Set<string>(),
-}: AStarOptions): AStarResult => {
+}: AstarOptions): AstarResult => {
   if (
     columns <= 0 ||
     rows <= 0 ||
