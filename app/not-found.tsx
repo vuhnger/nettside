@@ -1,6 +1,6 @@
 import { Heading } from "@digdir/designsystemet-react";
 
-import AStarVisualization from "@/components/home/AStarVisualization";
+import AstarVisualization from "@/components/home/AstarVisualization";
 
 export default function NotFound() {
   return (
@@ -8,7 +8,7 @@ export default function NotFound() {
       className="relative isolate flex min-h-screen items-center justify-center overflow-hidden px-4 py-24"
       style={{ backgroundColor: "var(--ds-color-neutral-background-default)" }}
     >
-      <AStarVisualization />
+      <AstarVisualization />
 
       <div className="relative z-10 text-center">
         <Heading data-size="lg" style={{ margin: 0 }}>

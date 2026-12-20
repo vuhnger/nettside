@@ -11,7 +11,7 @@ import {
 const MstVisualization = dynamic(() => import("./MstVisualization"), {
   ssr: false,
 });
-const AStarVisualization = dynamic(() => import("./AStarVisualization"), {
+const AstarVisualization = dynamic(() => import("./AstarVisualization"), {
   ssr: false,
 });
 
@@ -23,7 +23,7 @@ const HomeVisualization = () => {
   );
 
   return visualization === "astar" ? (
-    <AStarVisualization />
+    <AstarVisualization />
   ) : (
     <MstVisualization showGrid={false} />
   );

@@ -1,4 +1,4 @@
-export type AStarSettings = {
+export type AstarSettings = {
   gridSize: number;
   obstacleDensity: number;
   visitedStepMs: number;
@@ -6,7 +6,7 @@ export type AStarSettings = {
   cyclePauseMs: number;
 };
 
-export const BASE_SETTINGS: AStarSettings = {
+export const BASE_SETTINGS: AstarSettings = {
   gridSize: 28,
   obstacleDensity: 0.13,
   visitedStepMs: 18,
@@ -14,7 +14,7 @@ export const BASE_SETTINGS: AStarSettings = {
   cyclePauseMs: 200,
 };
 
-export const MOBILE_SETTINGS: AStarSettings = {
+export const MOBILE_SETTINGS: AstarSettings = {
   gridSize: 36,
   obstacleDensity: 0.1,
   visitedStepMs: 24,
@@ -22,7 +22,7 @@ export const MOBILE_SETTINGS: AStarSettings = {
   cyclePauseMs: 2200,
 };
 
-export const REDUCED_SETTINGS: AStarSettings = {
+export const REDUCED_SETTINGS: AstarSettings = {
   gridSize: 44,
   obstacleDensity: 0.08,
   visitedStepMs: 0,

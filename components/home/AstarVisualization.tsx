@@ -17,7 +17,7 @@ import {
   REDUCED_SETTINGS,
 } from "./astar/settings";
 
-const AStarVisualization = () => {
+const AstarVisualization = () => {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const environment = useVisualizationEnvironment();
@@ -195,4 +195,4 @@ const AStarVisualization = () => {
   );
 };
 
-export default AStarVisualization;
+export default AstarVisualization;

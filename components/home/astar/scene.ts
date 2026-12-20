@@ -1,13 +1,13 @@
 import {
-  findAStarPath,
+  findAstarPath,
   getGridPositionKey,
-  type AStarResult,
+  type AstarResult,
   type GridPosition,
 } from "@/lib/astar";
 
-import type { AStarSettings } from "./settings";
+import type { AstarSettings } from "./settings";
 
-export type Scene = AStarResult & {
+export type Scene = AstarResult & {
   start: GridPosition;
   goal: GridPosition;
   blocked: Set<string>;
@@ -40,7 +40,7 @@ const getCornerPosition = (
 export const createScene = (
   columns: number,
   rows: number,
-  settings: AStarSettings,
+  settings: AstarSettings,
 ): Scene => {
   const rangeX = Math.max(1, Math.floor(columns * 0.14));
   const rangeY = Math.max(1, Math.floor(rows * 0.14));
@@ -64,10 +64,10 @@ export const createScene = (
       }
     }
 
-    const result = findAStarPath({ columns, rows, start, goal, blocked });
+    const result = findAstarPath({ columns, rows, start, goal, blocked });
     if (result.path.length > 0) return { ...result, start, goal, blocked };
   }
 
-  const result = findAStarPath({ columns, rows, start, goal });
+  const result = findAstarPath({ columns, rows, start, goal });
   return { ...result, start, goal, blocked: new Set() };
 };

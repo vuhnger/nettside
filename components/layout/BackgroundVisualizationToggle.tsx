@@ -15,10 +15,10 @@ const BackgroundVisualizationToggle = () => {
     getBackgroundVisualization,
     () => "astar",
   );
-  const isAStar = visualization === "astar";
+  const isAstar = visualization === "astar";
 
   const toggleVisualization = () => {
-    setBackgroundVisualization(isAStar ? "mst" : "astar");
+    setBackgroundVisualization(isAstar ? "mst" : "astar");
   };
 
   return (
@@ -26,8 +26,8 @@ const BackgroundVisualizationToggle = () => {
       type="button"
       onClick={toggleVisualization}
       aria-label="A-star-bakgrunn"
-      aria-pressed={isAStar}
-      title={isAStar ? "Vis MST-bakgrunn" : "Vis A-star-bakgrunn"}
+      aria-pressed={isAstar}
+      title={isAstar ? "Vis MST-bakgrunn" : "Vis A-star-bakgrunn"}
       style={{
         width: "2rem",
         height: "2rem",
@@ -43,7 +43,7 @@ const BackgroundVisualizationToggle = () => {
         transition: "color 0.2s, background-color 0.2s, box-shadow 0.2s",
       }}
     >
-      {isAStar ? (
+      {isAstar ? (
         <Route aria-hidden="true" size={17} strokeWidth={2.25} absoluteStrokeWidth />
       ) : (
         <Network aria-hidden="true" size={17} strokeWidth={2.25} absoluteStrokeWidth />
